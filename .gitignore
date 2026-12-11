@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+# 运行期台账（验收默认使用临时目录；如本地落盘到仓库 data/ 则忽略）
+data/
+*.jsonl

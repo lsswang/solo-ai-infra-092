@@ -1,0 +1,10 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[project]
+name = "medqc-stratified-consistency"
+version = "1.0.0"
+description = "医疗影像分层稳健一致性校验服务与质控复核派单台"
+requires-python = ">=3.10"
